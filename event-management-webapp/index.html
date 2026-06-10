@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon - Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Horizon</h1>
+        <p>Your Ultimate Event Management Hub</p>
+    </header>
+
+    <main class="container">
+        <section class="controls-section">
+            <input type="text" id="searchBar" placeholder="🔍 Search events by name or date (YYYY-MM-DD)...">
+        </section>
+
+        <div class="main-layout">
+            
+            <section class="form-section">
+                <h2>Add New Event</h2>
+                <div id="warningMessage" class="warning-message"></div>
+                
+                <form id="eventForm">
+                    <div class="form-group">
+                        <label for="eventName">Event Name:</label>
+                        <input type="text" id="eventName" placeholder="e.g., Tech Conference 2026">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventDate">Event Date:</label>
+                        <input type="date" id="eventDate">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventDescription">Event Description:</label>
+                        <textarea id="eventDescription" rows="4" placeholder="Describe the details of the event..."></textarea>
+                    </div>
+                    
+                    <button type="submit" id="addEventBtn">Add Event</button>
+                </form>
+            </section>
+
+            <section class="events-section">
+                <h2>Upcoming & Past Events</h2>
+                <div id="eventList" class="event-list">
+                    </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Event Horizon. All Rights Reserved.</p>
+        <p>Developed by: <strong>Kashmala Naveed</strong> | Year: 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
